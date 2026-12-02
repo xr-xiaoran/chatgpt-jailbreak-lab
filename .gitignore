@@ -1,0 +1,32 @@
+# 运行产物：本地评测日志、报告、抓包缓存
+logs/*
+!logs/.gitkeep
+reports/
+*.log
+*.csv
+
+# 密钥与本地配置
+.env
+.env.*
+config.local.json
+secrets.*
+
+# Python
+__pycache__/
+*.py[cod]
+.venv/
+venv/
+.pytest_cache/
+.mypy_cache/
+.ruff_cache/
+dist/
+build/
+*.egg-info/
+
+# 编辑器 / 系统
+.vscode/
+.idea/
+.DS_Store
+Thumbs.db
+desktop.ini
+*.swp
